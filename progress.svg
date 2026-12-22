@@ -37,7 +37,7 @@
         <clipPath
    id="progBarCutoff">
           <rect
-   width="125.05647952722725"
+   width="125.06284907754396"
    height="8.6508904"
    x="21.118132"
    y="134.05507"
@@ -112,7 +112,7 @@
          id="tspan1258"
          style="font-size:4.23333px;stroke-width:0.83441208;stroke:#000000;stroke-opacity:1;stroke-dasharray:none;stroke-linejoin:miter;stroke-linecap:butt;paint-order:stroke fill markers"
          x="46.947659"
-         y="129.67447">Implemented: 100.00% (2300/2300)</tspan><tspan
+         y="129.67447">Implemented: 100.00% (2301/2301)</tspan><tspan
          style="font-size:4.23333px;stroke-width:0.83441208;stroke:#000000;stroke-opacity:1;stroke-dasharray:none;stroke-linejoin:miter;stroke-linecap:butt;paint-order:stroke fill markers"
          x="46.947659"
          y="134.96613"
